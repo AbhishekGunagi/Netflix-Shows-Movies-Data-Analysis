@@ -128,9 +128,9 @@ Filter by content type, genre, country, and release-year range in real time.
 
 ## 👤 Author
 
-**Abhishek Madan Gunagi**
+**Abhishek Gunagi**
 AI & Machine Learning Graduate | Data & Software Engineering Enthusiast
-[GitHub](https://github.com/) · [LinkedIn](https://linkedin.com/)
+[GitHub](https://github.com/AbhishekGunagi) · [LinkedIn](https://www.linkedin.com/in/abhishek-gunagi-395741249/)
 
 ---
 
