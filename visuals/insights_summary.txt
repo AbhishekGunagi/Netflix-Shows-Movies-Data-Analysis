@@ -1,0 +1,9 @@
+NETFLIX EDA — KEY INSIGHTS
+========================================
+Total titles analyzed: 7777
+Movies: 5377 | TV Shows: 2400
+Most common genre: International Movies
+Top content-producing country: United States
+Peak year for content additions: 2019
+Average movie duration: 99 minutes
+Most common maturity rating: TV-MA
