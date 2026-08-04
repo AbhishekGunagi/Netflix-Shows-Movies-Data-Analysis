@@ -1,4 +1,4 @@
-NETFLIX EDA â€” KEY INSIGHTS
+NETFLIX EDA — KEY INSIGHTS
 ========================================
 Total titles analyzed: 7777
 Movies: 5377 | TV Shows: 2400

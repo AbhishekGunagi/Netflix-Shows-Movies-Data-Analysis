@@ -73,29 +73,15 @@ netflix-eda/
 
 ## 🚀 Getting Started
 
-### 1. Clone & install dependencies
-```bash
-git clone https://github.com/<your-username>/netflix-eda.git
-cd netflix-eda
+## How to Run
+
 pip install -r requirements.txt
-```
-
-### 2. Run the EDA pipeline (cleans data + generates all charts)
-```bash
 python src/eda.py
-```
-This regenerates `data/netflix_clean.csv` and every chart in `visuals/`.
-
-### 3. Explore the notebook
-```bash
-jupyter notebook notebooks/netflix_eda.ipynb
-```
-
-### 4. Launch the interactive dashboard
-```bash
 streamlit run streamlit_app.py
-```
-Filter by content type, genre, country, and release-year range in real time.
+
+or just run
+
+python src/eda.py; streamlit run streamlit_app.py
 
 ---
 
